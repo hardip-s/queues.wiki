@@ -9,3 +9,6 @@ return repository.findall(limit);
 ### 23/08/2021 files changes on branch main
 1. AEDataRepository added the custom query  - getIncompleteQueue() method
 2. AEDataService - updated to call the getIncompleteQueue() method
+
+### 24/08/2021 added High Level design doc to the source.
+Branch main : https://github.com/hardip-s/queues/blob/main/High%20Level%20Design.docx
