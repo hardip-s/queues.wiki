@@ -12,3 +12,6 @@ return repository.findall(limit);
 
 ### 24/08/2021 added High Level design doc to the source.
 Branch main : https://github.com/hardip-s/queues/blob/main/High%20Level%20Design.docx
+
+### 24/08/2021 added ER Diagram to the source.
+Branch main : https://github.com/hardip-s/queues/blob/main/Database%20ER%20diagram.pdf
