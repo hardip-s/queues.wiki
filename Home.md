@@ -23,15 +23,16 @@ https://stackoverflow.com/questions/45663025/spring-data-jpa-multiple-enablejpar
 ### queries 
 CREATE TABLE user_assignment (
     userid Varchar2(50) NOT NULL,
-    docid Number NOT NULL,
+    docid Varchar2(50) NOT NULL,
     assigned_by Varchar2(50) NOT NULL , 
     assignment_dt DATE NOT NULL,
-    PRIMARY user_assignment_pk KEY(userid,docid)
+    PRIMARY KEY(userid,docid)
+    CONSTRAINT fk_user_assignment_docid  FOREIGN KEY (docid)  REFERENCES ae_dt1 (docid) 
  );
 
 CREATE TABLE user_assignment_history (
     userid Varchar2(50) NOT NULL,
-    docid Number NOT NULL,
+    docid Varchar2(50) NOT NULL,
     assigned_by Varchar2(50) NOT NULL , 
-    assignment_dt DATE NOT NULL,
+    assignment_dt DATE NOT NULL
  );
