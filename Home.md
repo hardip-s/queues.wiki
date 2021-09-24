@@ -19,3 +19,19 @@ Branch main : https://github.com/hardip-s/queues/blob/main/Database%20ER%20diagr
 ### multiple data source 
 https://mmafrar.medium.com/configuring-multiple-data-sources-with-spring-boot-2-and-spring-data-jpa-8e236844e80f
 https://stackoverflow.com/questions/45663025/spring-data-jpa-multiple-enablejparepositories
+
+### queries 
+CREATE TABLE user_assignment (
+    userid Varchar2(50) NOT NULL,
+    docid Number NOT NULL,
+    assigned_by Varchar2(50) NOT NULL , 
+    assignment_dt DATE NOT NULL,
+    PRIMARY user_assignment_pk KEY(userid,docid)
+ );
+
+CREATE TABLE user_assignment_history (
+    userid Varchar2(50) NOT NULL,
+    docid Number NOT NULL,
+    assigned_by Varchar2(50) NOT NULL , 
+    assignment_dt DATE NOT NULL,
+ );
